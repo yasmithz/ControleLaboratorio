@@ -431,12 +431,10 @@ opera o sistema, não uma funcionalidade de login
 ou autenticação implementada.
 
 <p align="center">
-  <img src="assets/modelagens/01-casos-de-uso.png" width="850">
+
+  <img width="945" height="1168" alt="image" src="https://github.com/user-attachments/assets/88181637-9709-41a0-89d1-35e5b8e3c554" />
 </p>
 
-<p align="center">
-  <em>Figura 1 — Diagrama de casos de uso atualizado.</em>
-</p>
 
 ### 2. Diagrama de classes do domínio
 
@@ -490,7 +488,8 @@ Cada empréstimo está associado a exatamente um
 aluno e um equipamento.
 
 <p align="center">
-  <img src="assets/modelagens/02-classes-dominio.png" width="850">
+  <img width="1135" height="593" alt="image" src="https://github.com/user-attachments/assets/26830649-86d5-4f31-bab2-d8b5bff64cd7" />
+
 </p>
 
 <p align="center">
@@ -540,7 +539,8 @@ Responsável pelas verificações do sistema e
 pelas opções de execução e apresentação.
 
 <p align="center">
-  <img src="assets/modelagens/03-estrutura-java.png" width="950">
+  <img width="1750" height="1493" alt="image" src="https://github.com/user-attachments/assets/309aede5-904d-4016-841c-c0205fd52733" />
+
 </p>
 
 <p align="center">
@@ -569,7 +569,8 @@ o sistema impede a conclusão e desfaz
 as alterações não confirmadas, quando necessário.
 
 <p align="center">
-  <img src="assets/modelagens/04-sequencia-emprestimo.png" width="950">
+  <img width="1700" height="1600" alt="image" src="https://github.com/user-attachments/assets/5c33afca-d022-4f17-b60e-6ce3a503badf" />
+
 </p>
 
 <p align="center">
@@ -595,7 +596,8 @@ O registro permanece armazenado no histórico
 mesmo após a finalização do empréstimo.
 
 <p align="center">
-  <img src="assets/modelagens/05-sequencia-devolucao.png" width="950">
+  <img width="1700" height="1600" alt="image" src="https://github.com/user-attachments/assets/fff76e58-0844-4f7f-9095-a4f15db73cef" />
+
 </p>
 
 <p align="center">
