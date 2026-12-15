@@ -389,16 +389,6 @@ Esses diagramas permitiram compreender como as
 solicitações são processadas e como as informações
 são registradas no banco de dados.
 
-#### Sequência de empréstimo inicial
-
-<img width="1700" height="1600" alt="image" src="https://github.com/user-attachments/assets/d7d60aae-ad1a-4043-94b4-f9a95586e9b5" />
-
-
-#### Sequência de devolução inicial
-
-<img width="1700" height="1600" alt="image" src="https://github.com/user-attachments/assets/93f665c0-cbda-430d-a190-c7ba29405c54" />
-
-
 ---
 
 ## Modelagem UML atualizada
