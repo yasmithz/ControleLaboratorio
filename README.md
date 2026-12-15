@@ -425,6 +425,10 @@ ou autenticação implementada.
   <img width="945" height="1168" alt="image" src="https://github.com/user-attachments/assets/88181637-9709-41a0-89d1-35e5b8e3c554" />
 </p>
 
+<p align="center">
+  <em>Figura 1 — Diagrama de casos de uso atualizado.</em>
+</p>
+
 
 ### 2. Diagrama de classes do domínio
 
